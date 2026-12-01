@@ -39,3 +39,4 @@ src/*.o
 src/*.so
 src/*.dll
 aoc_2026.Rproj
+input/
